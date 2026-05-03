@@ -1,0 +1,2439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Priyesh Business - Your End-to-End Partner for Marketplace Success. We help brands grow on Amazon, Flipkart, Meesho & more with account setup, product optimization, marketing & catalog management.">
+    <meta name="keywords" content="e-commerce services, marketplace management, Amazon seller services, Flipkart seller, product listing, brand registration, D2C sellers, online business">
+    <meta name="author" content="Priyesh Business">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Priyesh Business - Complete E-Commerce Marketplace Services">
+    <meta property="og:description" content="Launch, List, Market, and Scale Your Brand Online with expert marketplace support.">
+    <meta property="og:type" content="website">
+    
+    <title>Priyesh Business | Complete E-Commerce Marketplace Services</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap)" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+    
+    <style>
+        /* ===== CSS VARIABLES ===== */
+        :root {
+            --primary-blue: #1e40af;
+            --primary-blue-dark: #1e3a8a;
+            --primary-blue-light: #3b82f6;
+            --accent-orange: #f97316;
+            --accent-orange-dark: #ea580c;
+            --accent-orange-light: #fb923c;
+            --dark: #0f172a;
+            --dark-gray: #1e293b;
+            --medium-gray: #475569;
+            --light-gray: #94a3b8;
+            --lighter-gray: #e2e8f0;
+            --lightest-gray: #f8fafc;
+            --white: #ffffff;
+            --success: #22c55e;
+            --gradient-primary: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-light) 100%);
+            --gradient-orange: linear-gradient(135deg, var(--accent-orange) 0%, var(--accent-orange-light) 100%);
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+            --transition: all 0.3s ease;
+        }
+
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* ===== UTILITIES ===== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-dark {
+            background-color: var(--dark);
+            color: var(--white);
+        }
+
+        .section-light {
+            background-color: var(--lightest-gray);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-orange);
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .section-dark .section-title {
+            color: var(--white);
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        .section-dark .section-subtitle {
+            color: var(--light-gray);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--gradient-orange);
+            color: var(--white);
+            box-shadow: 0 4px 14px 0 rgba(249, 115, 22, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(249, 115, 22, 0.5);
+        }
+
+        .btn-secondary {
+            background: var(--white);
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--dark);
+        }
+
+        .btn-white:hover {
+            background: var(--lightest-gray);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-white {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline-white:hover {
+            background: var(--white);
+            color: var(--dark);
+        }
+
+        /* ===== HEADER & NAVIGATION ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .header.scrolled {
+            background: var(--white);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--gradient-primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+
+        .logo span {
+            color: var(--accent-orange);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-link {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--dark-gray);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-orange);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-blue);
+        }
+
+        .nav-cta {
+            padding: 12px 24px;
+            font-size: 0.95rem;
+        }
+
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .mobile-toggle span {
+            width: 28px;
+            height: 3px;
+            background: var(--dark);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--dark) 0%, var(--dark-gray) 50%, var(--primary-blue-dark) 100%);
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='[w3.org](http://www.w3.org/2000/svg)'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text {
+            color: var(--white);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(249, 115, 22, 0.2);
+            border: 1px solid rgba(249, 115, 22, 0.4);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--accent-orange-light);
+            margin-bottom: 24px;
+        }
+
+        .hero-badge i {
+            font-size: 0.75rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 3.75rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+        }
+
+        .hero-title span {
+            background: var(--gradient-orange);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: var(--light-gray);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--white);
+            line-height: 1;
+        }
+
+        .stat-number span {
+            color: var(--accent-orange);
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--light-gray);
+            margin-top: 8px;
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-image {
+            position: relative;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            border-radius: 24px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .platform-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .platform-card-hero {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .platform-card-hero:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .platform-card-hero img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            margin: 0 auto 12px;
+        }
+
+        .platform-card-hero span {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .floating-card {
+            position: absolute;
+            background: var(--white);
+            border-radius: 12px;
+            padding: 16px 20px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .floating-card-1 {
+            top: -20px;
+            right: -20px;
+        }
+
+        .floating-card-2 {
+            bottom: -20px;
+            left: -20px;
+            animation-delay: 1.5s;
+        }
+
+        .floating-card-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+
+        .floating-card-icon.success {
+            background: rgba(34, 197, 94, 0.1);
+            color: var(--success);
+        }
+
+        .floating-card-icon.orange {
+            background: rgba(249, 115, 22, 0.1);
+            color: var(--accent-orange);
+        }
+
+        .floating-card-text strong {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--dark);
+        }
+
+        .floating-card-text span {
+            font-size: 0.8rem;
+            color: var(--medium-gray);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--lighter-gray);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-orange);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--lightest-gray);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            color: var(--primary-blue);
+            margin-bottom: 24px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: var(--gradient-primary);
+            color: var(--white);
+        }
+
+        .service-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 12px;
+        }
+
+        .service-description {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ===== PLATFORMS SECTION ===== */
+        .platforms-wrapper {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 24px;
+        }
+
+        .platform-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .platform-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-blue-light);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .platform-logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 800;
+            border-radius: 12px;
+        }
+
+        .platform-logo.amazon { background: #FF9900; color: #232F3E; }
+        .platform-logo.flipkart { background: #2874F0; color: white; }
+        .platform-logo.meesho { background: #F43397; color: white; }
+        .platform-logo.ajio { background: #2D2D2D; color: white; }
+        .platform-logo.snapdeal { background: #E40046; color: white; }
+        .platform-logo.myntra { background: #FF3F6C; color: white; }
+
+        .platform-name {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        /* ===== WHY CHOOSE US ===== */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .why-content h2 {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .why-content p {
+            font-size: 1.1rem;
+            color: var(--light-gray);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .why-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .why-item-icon {
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            background: rgba(249, 115, 22, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-orange);
+            font-size: 1.25rem;
+        }
+
+        .why-item-content h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+
+        .why-item-content p {
+            font-size: 0.95rem;
+            color: var(--light-gray);
+            margin: 0;
+        }
+
+        .why-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .why-stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .why-stat-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .why-stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--accent-orange);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .why-stat-label {
+            font-size: 0.95rem;
+            color: var(--light-gray);
+        }
+
+        /* ===== PACKAGES SECTION ===== */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .package-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition);
+            border: 2px solid var(--lighter-gray);
+        }
+
+        .package-card.featured {
+            border-color: var(--accent-orange);
+            transform: scale(1.05);
+        }
+
+        .package-card:hover {
+            box-shadow: var(--shadow-xl);
+        }
+
+        .package-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-orange);
+            color: var(--white);
+            padding: 8px 24px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .package-header {
+            text-align: center;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--lighter-gray);
+            margin-bottom: 24px;
+        }
+
+        .package-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+
+        .package-description {
+            font-size: 0.95rem;
+            color: var(--medium-gray);
+        }
+
+        .package-price {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .package-price .amount {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+        }
+
+        .package-price .period {
+            font-size: 1rem;
+            color: var(--medium-gray);
+        }
+
+        .package-features {
+            margin-bottom: 32px;
+        }
+
+        .package-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--lightest-gray);
+            font-size: 0.95rem;
+            color: var(--dark-gray);
+        }
+
+        .package-features li:last-child {
+            border-bottom: none;
+        }
+
+        .package-features li i {
+            color: var(--success);
+            font-size: 1rem;
+        }
+
+        .package-cta {
+            width: 100%;
+        }
+
+        /* ===== PROCESS SECTION ===== */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            position: relative;
+        }
+
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 3px;
+            background: var(--lighter-gray);
+            z-index: 0;
+        }
+
+        .process-step {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .process-number {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--white);
+            margin: 0 auto 24px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .process-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 12px;
+        }
+
+        .process-description {
+            font-size: 0.95rem;
+            color: var(--medium-gray);
+            line-height: 1.6;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .testimonial-stars {
+            color: #FFC107;
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            color: var(--dark-gray);
+            line-height: 1.7;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .testimonial-avatar {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .testimonial-info h5 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .testimonial-info p {
+            font-size: 0.875rem;
+            color: var(--medium-gray);
+        }
+
+        /* ===== FAQ SECTION ===== */
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: 12px;
+            margin-bottom: 16px;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            border: 1px solid var(--lighter-gray);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--dark);
+            text-align: left;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            color: var(--primary-blue);
+        }
+
+        .faq-question i {
+            font-size: 1rem;
+            color: var(--accent-orange);
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer-content {
+            padding: 0 24px 24px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            background: var(--gradient-primary);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-title {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .cta-subtitle {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 32px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 16px;
+        }
+
+        .contact-info > p {
+            color: var(--medium-gray);
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .contact-item-icon {
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            background: var(--lightest-gray);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 1.25rem;
+        }
+
+        .contact-item-content h5 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 4px;
+        }
+
+        .contact-item-content p,
+        .contact-item-content a {
+            font-size: 0.95rem;
+            color: var(--medium-gray);
+        }
+
+        .contact-item-content a:hover {
+            color: var(--primary-blue);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: var(--lightest-gray);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: var(--primary-blue);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .contact-form {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--lighter-gray);
+        }
+
+        .contact-form h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+
+        .contact-form > p {
+            color: var(--medium-gray);
+            margin-bottom: 32px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--dark-gray);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            font-size: 1rem;
+            border: 2px solid var(--lighter-gray);
+            border-radius: 10px;
+            background: var(--lightest-gray);
+            transition: var(--transition);
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue-light);
+            background: var(--white);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            font-size: 1.05rem;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.75rem;
+            box-shadow: var(--shadow-lg);
+            z-index: 999;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 80px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand p {
+            color: var(--light-gray);
+            margin: 20px 0 30px;
+            line-height: 1.7;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 42px;
+            height: 42px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--accent-orange);
+            transform: translateY(-3px);
+        }
+
+        .footer-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: var(--white);
+        }
+
+        .footer-links li {
+            margin-bottom: 14px;
+        }
+
+        .footer-links a {
+            color: var(--light-gray);
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-orange);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-copyright {
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-legal a {
+            color: var(--light-gray);
+            font-size: 0.9rem;
+        }
+
+        .footer-legal a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* ===== RESPONSIVE STYLES ===== */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-visual {
+                display: none;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .platforms-wrapper {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .packages-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .package-card.featured {
+                transform: none;
+            }
+
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-steps::before {
+                display: none;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 40px 20px;
+                gap: 24px;
+                box-shadow: var(--shadow-lg);
+                transform: translateY(-150%);
+                opacity: 0;
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            .mobile-toggle {
+                display: flex;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .services-grid,
+            .packages-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .platforms-wrapper {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 24px;
+                align-items: center;
+            }
+
+            .why-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-legal {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .btn {
+                padding: 14px 24px;
+                font-size: 0.95rem;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .package-card {
+                padding: 30px 24px;
+            }
+
+            .contact-form {
+                padding: 30px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <div class="logo-icon">PB</div>
+                    Priyesh<span>Business</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#platforms" class="nav-link">Platforms</a></li>
+                    <li><a href="#packages" class="nav-link">Packages</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#contact" class="btn btn-primary nav-cta">Get Free Consultation</a></li>
+                </ul>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-rocket"></i>
+                        Trusted by 500+ Brands Across India
+                    </div>
+                    <h1 class="hero-title">
+                        Grow Your Online Business with <span>Complete E-Commerce Support</span>
+                    </h1>
+                    <p class="hero-description">
+                        Your end-to-end partner for marketplace success. We help brands launch, list, market, and scale on Amazon, Flipkart, Meesho, and more — handling everything from account setup to advertising.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-calendar-check"></i>
+                            Get Free Consultation
+                        </a>
+                        <a href="#services" class="btn btn-outline-white">
+                            <i class="fas fa-arrow-right"></i>
+                            Explore Services
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">500<span>+</span></div>
+                            <div class="stat-label">Brands Served</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50K<span>+</span></div>
+                            <div class="stat-label">Products Listed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">6<span>+</span></div>
+                            <div class="stat-label">Platforms Covered</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <div class="platform-grid">
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#FF9900;margin-bottom:8px;">
+                                    <i class="fab fa-amazon"></i>
+                                </div>
+                                <span>Amazon</span>
+                            </div>
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#2874F0;margin-bottom:8px;">
+                                    <i class="fas fa-shopping-bag"></i>
+                                </div>
+                                <span>Flipkart</span>
+                            </div>
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#F43397;margin-bottom:8px;">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <span>Meesho</span>
+                            </div>
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#2D2D2D;margin-bottom:8px;">
+                                    <i class="fas fa-tshirt"></i>
+                                </div>
+                                <span>Ajio</span>
+                            </div>
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#E40046;margin-bottom:8px;">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <span>Snapdeal</span>
+                            </div>
+                            <div class="platform-card-hero">
+                                <div style="font-size:2.5rem;color:#FF3F6C;margin-bottom:8px;">
+                                    <i class="fas fa-tag"></i>
+                                </div>
+                                <span>Myntra</span>
+                            </div>
+                        </div>
+                        <div class="floating-card floating-card-1">
+                            <div class="floating-card-icon success">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="floating-card-text">
+                                <strong>Account Approved</strong>
+                                <span>Just now</span>
+                            </div>
+                        </div>
+                        <div class="floating-card floating-card-2">
+                            <div class="floating-card-icon orange">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="floating-card-text">
+                                <strong>Sales +147%</strong>
+                                <span>This month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Services</span>
+                <h2 class="section-title">End-to-End Marketplace Solutions</h2>
+                <p class="section-subtitle">
+                    From account setup to scaling your sales, we provide comprehensive services to help your brand succeed on every major e-commerce platform.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3 class="service-title">Account Opening</h3>
+                    <p class="service-description">
+                        Complete seller account setup on Amazon, Flipkart, Meesho, Ajio, and more. We handle documentation, verification, and ensure fast approval.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-list-check"></i>
+                    </div>
+                    <h3 class="service-title">Product Listing & Optimization</h3>
+                    <p class="service-description">
+                        Professional product listings with SEO-optimized titles, descriptions, keywords, and high-quality images that convert browsers into buyers.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Marketing & Advertising</h3>
+                    <p class="service-description">
+                        Strategic PPC campaigns, sponsored ads management, and promotional strategies to boost visibility and drive targeted traffic to your listings.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="service-title">Brand Approval</h3>
+                    <p class="service-description">
+                        Navigate the brand approval process seamlessly. We help you get brand registry and authorization to sell restricted categories.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-trademark"></i>
+                    </div>
+                    <h3 class="service-title">Brand Creation & Registration</h3>
+                    <p class="service-description">
+                        Build your brand from scratch — logo design, brand identity, trademark registration, and brand store creation on marketplaces.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-boxes-stacked"></i>
+                    </div>
+                    <h3 class="service-title">Catalog Management</h3>
+                    <p class="service-description">
+                        Ongoing catalog maintenance, inventory updates, pricing optimization, and A+ content creation to keep your listings competitive.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platforms Section -->
+    <section class="section section-light" id="platforms">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Platforms We Work On</span>
+                <h2 class="section-title">Sell on India's Biggest Marketplaces</h2>
+                <p class="section-subtitle">
+                    We're experts across all major e-commerce platforms. Reach millions of customers where they already shop.
+                </p>
+            </div>
+            <div class="platforms-wrapper">
+                <div class="platform-card">
+                    <div class="platform-logo amazon">
+                        <i class="fab fa-amazon"></i>
+                    </div>
+                    <span class="platform-name">Amazon</span>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-logo flipkart">F</div>
+                    <span class="platform-name">Flipkart</span>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-logo meesho">M</div>
+                    <span class="platform-name">Meesho</span>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-logo ajio">A</div>
+                    <span class="platform-name">Ajio</span>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-logo snapdeal">S</div>
+                    <span class="platform-name">Snapdeal</span>
+                </div>
+                <div class="platform-card">
+                    <div class="platform-logo myntra">M</div>
+                    <span class="platform-name">Myntra</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section-dark" id="about">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-content">
+                    <span class="section-label">Why Choose Us</span>
+                    <h2>Your Trusted Partner for E-Commerce Growth</h2>
+                    <p>
+                        We combine industry expertise with personalized service to help brands of all sizes succeed in the competitive world of online marketplaces.
+                    </p>
+                    <ul class="why-list">
+                        <li class="why-item">
+                            <div class="why-item-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="why-item-content">
+                                <h4>Dedicated Account Managers</h4>
+                                <p>A single point of contact who understands your business and goals.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <div class="why-item-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="why-item-content">
+                                <h4>Quick Turnaround Time</h4>
+                                <p>Fast account approvals and rapid product listings to get you selling sooner.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <div class="why-item-icon">
+                                <i class="fas fa-hand-holding-dollar"></i>
+                            </div>
+                            <div class="why-item-content">
+                                <h4>Transparent Pricing</h4>
+                                <p>No hidden fees. Clear packages that fit your budget and requirements.</p>
+                            </div>
+                        </li>
+                        <li class="why-item">
+                            <div class="why-item-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="why-item-content">
+                                <h4>24/7 Support</h4>
+                                <p>Round-the-clock assistance to address your queries and concerns.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-stats">
+                    <div class="why-stat-card">
+                        <div class="why-stat-number">500+</div>
+                        <div class="why-stat-label">Happy Clients</div>
+                    </div>
+                    <div class="why-stat-card">
+                        <div class="why-stat-number">50K+</div>
+                        <div class="why-stat-label">Products Listed</div>
+                    </div>
+                    <div class="why-stat-card">
+                        <div class="why-stat-number">98%</div>
+                        <div class="why-stat-label">Success Rate</div>
+                    </div>
+                    <div class="why-stat-card">
+                        <div class="why-stat-number">5+</div>
+                        <div class="why-stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section" id="packages">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Pricing Packages</span>
+                <h2 class="section-title">Flexible Plans for Every Business</h2>
+                <p class="section-subtitle">
+                    Choose a package that fits your needs. From startups to established brands, we have solutions for everyone.
+                </p>
+            </div>
+            <div class="packages-grid">
+                <!-- Starter Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3 class="package-name">Starter</h3>
+                        <p class="package-description">Perfect for new sellers just getting started</p>
+                    </div>
+                    <div class="package-price">
+                        <span class="amount">₹9,999</span>
+                        <span class="period">/one-time</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check-circle"></i> 1 Platform Account Setup</li>
+                        <li><i class="fas fa-check-circle"></i> Up to 50 Product Listings</li>
+                        <li><i class="fas fa-check-circle"></i> Basic SEO Optimization</li>
+                        <li><i class="fas fa-check-circle"></i> Catalog Upload</li>
+                        <li><i class="fas fa-check-circle"></i> 1 Month Support</li>
+                        <li><i class="fas fa-check-circle"></i> Email Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary package-cta">Get Started</a>
+                </div>
+
+                <!-- Growth Package -->
+                <div class="package-card featured">
+                    <div class="package-badge">Most Popular</div>
+                    <div class="package-header">
+                        <h3 class="package-name">Growth</h3>
+                        <p class="package-description">Ideal for brands ready to scale</p>
+                    </div>
+                    <div class="package-price">
+                        <span class="amount">₹24,999</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check-circle"></i> 3 Platform Account Setup</li>
+                        <li><i class="fas fa-check-circle"></i> Up to 200 Product Listings</li>
+                        <li><i class="fas fa-check-circle"></i> Advanced SEO Optimization</li>
+                        <li><i class="fas fa-check-circle"></i> PPC Campaign Management</li>
+                        <li><i class="fas fa-check-circle"></i> Brand Approval Assistance</li>
+                        <li><i class="fas fa-check-circle"></i> Monthly Performance Reports</li>
+                        <li><i class="fas fa-check-circle"></i> Dedicated Account Manager</li>
+                        <li><i class="fas fa-check-circle"></i> Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary package-cta">Get Started</a>
+                </div>
+
+                <!-- Enterprise Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3 class="package-name">Enterprise</h3>
+                        <p class="package-description">Full-service for large catalogs</p>
+                    </div>
+                    <div class="package-price">
+                        <span class="amount">Custom</span>
+                        <span class="period">/pricing</span>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check-circle"></i> All Platform Account Setup</li>
+                        <li><i class="fas fa-check-circle"></i> Unlimited Product Listings</li>
+                        <li><i class="fas fa-check-circle"></i> Premium SEO & A+ Content</li>
+                        <li><i class="fas fa-check-circle"></i> Full Advertising Management</li>
+                        <li><i class="fas fa-check-circle"></i> Brand Registry & Trademark</li>
+                        <li><i class="fas fa-check-circle"></i> Custom Analytics Dashboard</li>
+                        <li><i class="fas fa-check-circle"></i> Dedicated Team</li>
+                        <li><i class="fas fa-check-circle"></i> 24/7 Priority Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary package-cta">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How It Works</span>
+                <h2 class="section-title">Simple Steps to Start Selling</h2>
+                <p class="section-subtitle">
+                    Our streamlined process gets you from zero to selling in no time.
+                </p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <h3 class="process-title">Free Consultation</h3>
+                    <p class="process-description">
+                        Share your business details and goals. We'll analyze your needs and recommend the best strategy.
+                    </p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <h3 class="process-title">Account Setup</h3>
+                    <p class="process-description">
+                        We handle all documentation and create your seller accounts on chosen marketplaces.
+                    </p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <h3 class="process-title">Product Launch</h3>
+                    <p class="process-description">
+                        Professional listing creation with optimized content, images, and keywords for maximum visibility.
+                    </p>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <h3 class="process-title">Scale & Grow</h3>
+                    <p class="process-description">
+                        Ongoing optimization, advertising campaigns, and support to continuously grow your sales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">
+                    Don't just take our word for it — hear from brands we've helped succeed.
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Priyesh Business helped us launch on Amazon and Flipkart within a week. Our sales increased by 200% in just three months. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RK</div>
+                        <div class="testimonial-info">
+                            <h5>Rajesh Kumar</h5>
+                            <p>Founder, StyleCraft India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The team's expertise in PPC advertising is exceptional. They optimized our campaigns and reduced our ACOS by 40% while increasing conversions."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">PS</div>
+                        <div class="testimonial-info">
+                            <h5>Priya Sharma</h5>
+                            <p>CEO, GreenLeaf Organics</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "As a manufacturer, we had no idea how to sell online. Priyesh Business guided us through everything and now we're successfully selling on 4 platforms."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AM</div>
+                        <div class="testimonial-info">
+                            <h5>Amit Mehta</h5>
+                            <p>Director, TechGear Manufacturing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">
+                    Got questions? We've got answers.
+                </p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take to set up a seller account?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Typically, we can set up your seller account within 3-7 business days, depending on the platform and document verification process. Some platforms like Meesho can be faster, while Amazon and Flipkart may take slightly longer due to their verification procedures.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What documents do I need to start selling?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            You'll typically need GST registration, PAN card, bank account details, address proof, and product-related documents. We'll provide a complete checklist based on your chosen platforms and help you prepare everything needed for approval.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you help with brand registration?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, we provide complete brand creation and registration services. This includes trademark filing, brand registry on Amazon, and brand approval on other platforms. We guide you through the entire process to protect your brand identity.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What if I already have an account but need help with listings?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely! Many of our clients come to us with existing accounts that need optimization. We can audit your current listings, optimize them for better visibility, create new listings, manage your advertising, and provide ongoing catalog management.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do your advertising services work?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We create and manage PPC campaigns tailored to your products and budget. This includes keyword research, campaign setup, bid optimization, and regular performance monitoring. You set the advertising budget, and we maximize your ROI through strategic campaign management.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I cancel or change my package?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, our packages are flexible. You can upgrade, downgrade, or cancel your subscription with 30 days notice. We believe in earning your business through results, not long-term contracts. One-time services are non-refundable once work has begun.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Grow Your E-Commerce Business?</h2>
+                <p class="cta-subtitle">
+                    Join 500+ successful brands who trust Priyesh Business to manage their marketplace presence. Get your free consultation today.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-white">
+                        <i class="fas fa-calendar-check"></i>
+                        Get Free Consultation
+                    </a>
+                    <a href="[wa.me](https://wa.me/919876543210)" class="btn btn-outline-white" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-label">Contact Us</span>
+                    <h2>Let's Start Your E-Commerce Journey</h2>
+                    <p>
+                        Have questions or ready to get started? Reach out to us through any of the channels below, or fill out the form and we'll get back to you within 24 hours.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>Phone</h5>
+                                <a href="tel:+919876543210">+91 98765 43210</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>Email</h5>
+                                <a href="mailto:info@priyeshbusiness.com">info@priyeshbusiness.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>WhatsApp</h5>
+                                <a href="[wa.me](https://wa.me/919876543210)" target="_blank">+91 98765 43210</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h5>Address</h5>
+                                <p>123 Business Park, Sector 45<br>New Delhi, India 110001</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <p>Fill out the form below and we'll get back to you shortly.</p>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="business">Business Type</label>
+                            <select id="business" name="business">
+                                <option value="">Select your business type</option>
+                                <option value="manufacturer">Manufacturer</option>
+                                <option value="brand">Brand Owner</option>
+                                <option value="reseller">Reseller</option>
+                                <option value="d2c">D2C Seller</option>
+                                <option value="startup">Startup</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="account">Account Opening</option>
+                                <option value="listing">Product Listing</option>
+                                <option value="marketing">Marketing & Advertising</option>
+                                <option value="brand">Brand Registration</option>
+                                <option value="full">Full Management</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">PB</div>
+                        Priyesh<span>Business</span>
+                    </a>
+                    <p>
+                        Your trusted partner for complete e-commerce marketplace solutions. Helping brands launch, list, market, and scale on major platforms since 2019.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#platforms">Platforms</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Account Opening</a></li>
+                        <li><a href="#services">Product Listing</a></li>
+                        <li><a href="#services">Marketing & Ads</a></li>
+                        <li><a href="#services">Brand Registration</a></li>
+                        <li><a href="#services">Catalog Management</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Platforms</h4>
+                    <ul class="footer-links">
+                        <li><a href="#platforms">Amazon India</a></li>
+                        <li><a href="#platforms">Flipkart</a></li>
+                        <li><a href="#platforms">Meesho</a></li>
+                        <li><a href="#platforms">Ajio</a></li>
+                        <li><a href="#platforms">Snapdeal</a></li>
+                        <li><a href="#platforms">Myntra</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2025 Priyesh Business. All rights reserved.
+                </p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="[wa.me](https://wa.me/919876543210)" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileToggle.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.classList.remove('active');
+            });
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all items
+                faqItems.forEach(faq => {
+                    faq.classList.remove('active');
+                    faq.querySelector('.faq-answer').style.maxHeight = null;
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // Form submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.name || !data.phone || !data.email) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            // Simulate form submission
+            alert('Thank you for your inquiry! We will get back to you within 24 hours.');
+            contactForm.reset();
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Counter animation for stats
+        const animateCounters = () => {
+            const counters = document.querySelectorAll('.stat-number, .why-stat-number');
+            counters.forEach(counter => {
+                const text = counter.innerText;
+                const target = parseInt(text.replace(/[^0-9]/g, ''));
+                const suffix = text.replace(/[0-9]/g, '');
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.innerHTML = text;
+                        clearInterval(timer);
+                    } else {
+                        counter.innerHTML = Math.floor(current) + suffix;
+                    }
+                }, 30);
+            });
+        };
+
+        // Trigger counter animation when stats are in view
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        const heroStats = document.querySelector('.hero-stats');
+        if (heroStats) {
+            statsObserver.observe(heroStats);
+        }
+    </script>
+</body>
+</html>
